@@ -1,10 +1,10 @@
-# Package name
-Package Name
+# Learning Machine
+Learning Machine is a machine that learns.  
 <pre>
-  pip install independent-machine
+  pip install learning-machine
 </pre>
 Then:
 ```Python
   # Python
-  import independent_machine
+  import learning_machine
 ```
