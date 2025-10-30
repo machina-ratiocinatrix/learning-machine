@@ -1,7 +1,7 @@
 # Learning Machine
 Learning Machine is a machine that learns.  
 <pre>
-  pip install learning-machine
+  pip install git+https://github.com/machina-ratiocinatrix/learning-machine.git
 </pre>
 Then:
 ```Python
